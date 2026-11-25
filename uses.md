@@ -5,7 +5,7 @@ title: The things I use
 
 ## Hardware
 
-- 16" [MacBook Pro](https://www.apple.com/uk/shop/buy-mac/macbook-pro). It has an M2 chip. I like it a lot, but it's a company machine, not mine.
+- 16" M4 [MacBook Pro](https://www.apple.com/uk/shop/buy-mac/macbook-pro) for work. 16" M2 MacBook Pro dual-booting MacOS and Asahi Linux (Fedora with Plasma) for play.
 - 8BitDo's [Commodore-style keyboard](https://www.8bitdo.com/retro-mechanical-keyboard-c64/). Clacky, compact, and very stylish.
 - A keyboard wrist rest made of black walnut, [the best wood](/best). I commissioned this from someone selling chopping boards at the local market.
 - A [Logitech G502 Hero](https://www.logitechg.com/en-gb/products/gaming-mice/g502-hero-gaming-mouse.910-005471.html) mouse. It's great, but I'm not good enough at videogames for my mouse to have ever been the bottleneck. I do love the unlockable scroll wheel for whizzing through long web pages.
