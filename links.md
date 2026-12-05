@@ -138,6 +138,7 @@ I love a personal blog, although they can be tough to define. These blogs may in
 - [Cal Newport](https://calnewport.com) - Author of books including _Deep Work_ and _A World Without E-mail_.
 - [Daring Fireball](https://daringfireball.net) - Consistently thoughtful opinions about technology by the person who brought us Markdown.
 - [David Rumsey Map Collection](https://www.davidrumsey.com/) - "For David Rumsey, maps constitute the fabric of memory. They carry images of boundless worlds and the people who live there — past, present, and even the future."
+- [The Digicam](https://thedigicam.com/) - A catalogue of 2,400+ digicams with sample photos.
 - [heronebag.com](https://heronebag.com) - One-bag travel and digital nomadding.
 - [The World of Hotel Label](http://hotel-label.com/) - Scans of hotel luggage tags, etc. 
 - [kottke.org](http://kottke.org) - Home of fine hypertext products. One of the best blogs around in terms of how consistently varied and interesting it is.
@@ -158,12 +159,14 @@ I love a personal blog, although they can be tough to define. These blogs may in
 - [The Virtual OS Museum](https://virtualosmuseum.org/) - A virtual museum of OSes and applications running under emulation.
 - [Winamp Skin Museum](https://skins.webamp.org) - An archive of Winamp skins.
 - [Preservation 101: Preservation Basics for Paper and Media Collections - Online Textbook](https://www.nedcc.org/preservation101/)
+- [Pendium](https://pendium.rknight.me/) - robb knight's pen site
 
-### Work beats
+### Music
 
 - [Nightwave Plaza](https://plaza.one) - 24/7 vaporwave radio station
 - [Rainwave](https://rainwave.cc/all/#!/) - VG/chiptune/remix radio
 - [Watering a flower Haruomi Hosono 1984 cassette (花に水)](https://www.youtube.com/watch?v=34UutDrXV2Q)
+- [Attention Kmart Shoppers](https://www.attentionshoppers.net)
 
 ### Fun
 
