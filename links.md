@@ -19,6 +19,7 @@ Here are some pages that are important to me, have a cool design, or simply brin
 <a href="https://starbreaker.org/"><img src="/assets/images/badges/starbreaker.avif" alt="Starbreaker"></a>
 <a href="https://indieweb.org"><img src="/assets/images/badges/iwc.png" alt="IndieWeb Camp"></a>
 <a href="https://benovermyer.com"><img src="/assets/images/badges/benovermyer.gif" alt="Ben Overmyer"></a>
+<a href="https://rknight.me"><img src="/assets/images/badges/robbknight.gif" alt="Robb Knight"></a>
 </div>
 
 <div class="webrings" style="margin-bottom: 1em;">
