@@ -171,6 +171,7 @@ I love a personal blog, although they can be tough to define. These blogs may in
 
 ### Fun
 
+- [coo.mx](https://coo.mx) - Covert Ornithological Operations
 - [Destroy any website](https://www.spritefusion.com/games/destroy-any-website)
 - [neal.fun](https://neal.fun)
 - [Weball](https://www.funwithcomputervision.com/weball/) - Roll up webpages into katamari
